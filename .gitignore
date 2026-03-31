@@ -1,0 +1,66 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+
+# =========================
+# PySpark
+# =========================
+spark-warehouse/
+metastore_db/
+derby.log
+
+# =========================
+# Airflow
+# =========================
+airflow.cfg
+airflow.db
+logs/
+plugins/__pycache__/
+
+# =========================
+# Data
+# =========================
+data/
+bronze/
+silver/
+gold/
+*.parquet
+*.csv
+*.json
+
+# =========================
+# Great Expectations
+# =========================
+great_expectations/uncommitted/
+
+# =========================
+# Docker
+# =========================
+*.log
+docker-compose.override.yml
+
+# =========================
+# Env & Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db

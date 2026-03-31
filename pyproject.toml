@@ -1,0 +1,15 @@
+[project]
+name = "sales-data-pipeline"
+version = "0.1.0"
+description = "Practice sales data pipeline with Python, PostgreSQL, SQL, and Airflow."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faker>=40.11.0",
+    "pandas>=3.0.1",
+    "psycopg2-binary>=2.9.11",
+    "python-dateutil>=2.9.0.post0",
+]
+
+[project.scripts]
+sales-pipeline = "sales_pipeline.cli:main"
