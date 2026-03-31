@@ -35,6 +35,11 @@ generate_data -> load_raw -> clean_data
 sales-pipeline-practice-master/
 |-- dags/
 |   `-- sales_pipeline.py
+|-- images/
+|   |-- airflow-dag-success.png
+|   |-- airflow-dag-success2.png
+|   |-- clean-sales-sample.png
+|   `-- revenue-by-category.png
 |-- infrastructure/
 |   `-- docker/
 |       `-- init.sql
@@ -53,6 +58,7 @@ sales-pipeline-practice-master/
 |       `-- loading.py
 |-- tests/
 |   `-- data/
+|-- README.md
 |-- docker-compose.yml
 |-- main.py
 `-- pyproject.toml
