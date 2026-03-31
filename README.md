@@ -155,15 +155,15 @@ ORDER BY revenue DESC;
 ## Screenshots
 
 ### Airflow DAG Run
-![Airflow DAG run](assets/images/airflow-dag-success.png)
+![Airflow DAG run](images/airflow-dag-success.png)
 
-![Airflow DAG run](assets/images/airflow-dag-success2.png)
+![Airflow DAG run](images/airflow-dag-success2.png)
 
 ### Clean Sales Sample
-![Clean sales sample](assets/images/clean-sales-sample.png)
+![Clean sales sample](images/clean-sales-sample.png)
 
 ### Revenue by Category
-![Revenue by category](assets/images/revenue-by-category.png)
+![Revenue by category](images/revenue-by-category.png)
 
 
 ## Local Database Defaults
