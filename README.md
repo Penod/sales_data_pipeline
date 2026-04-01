@@ -138,7 +138,7 @@ SELECT COUNT(*) AS clean_count FROM clean_sales;
 SELECT * FROM clean_sales LIMIT 10;
 ```
 
-Portfolio-friendly analysis query:
+Revenue analysis query:
 
 ```sql
 SELECT
